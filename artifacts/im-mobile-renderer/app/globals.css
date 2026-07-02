@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 覆盖 Tailwind Preflight 的 img max-width: 100%，以支持 Figma 精确尺寸 */
+img {
+  max-width: none !important;
+}

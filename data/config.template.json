@@ -1,0 +1,103 @@
+{
+    "providers": [
+        {
+            "provider": "aliyun",
+            "models": [
+                {
+                    "model": "qwen3-next-80b-a3b-instruct",
+                    "title": "Qwen3-80b",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "qwen-plus",
+                    "title": "Qwen-Plus",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "qwen-max",
+                    "title": "Qwen-Max",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+           
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "qwen-turbo",
+                    "title": "Qwen-Turbo",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+    
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "qwen3-max",
+                    "title": "Qwen3-Max",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+     
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "qwen3-235b-a22b",
+                    "title": "Qwen3-235b-a22b",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+     
+                    ],
+                    "apiKey": "sk-****"
+                },
+                 {
+                    "model": "qwen3-vl-plus",
+                    "title": "Qwen3-Vl-Plus",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+                        "vision"
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "qwen3-vl-flash",
+                    "title": "Qwen3-Vl-Flash",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+                        "vision"
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "deepseek-v3.2",
+                    "title": "Deepseek-V3.2",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "kimi-k2-thinking",
+                    "title": "Kimi-K2-Thinking",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+                    ],
+                    "apiKey": "sk-****"
+                },
+                {
+                    "model": "glm-4.6",
+                    "title": "Glm-4.6",
+                    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+                    "features": [
+                    ],
+                    "apiKey": "sk-****"
+                }
+            ]
+        }
+    ]
+}
